@@ -1,0 +1,25 @@
+doctype html
+html
+  head
+    title Профиль
+    link(rel="stylesheet", href="/styles.css")
+    link(rel="icon", href="/favicon.ico")
+  body(class=theme)
+    .profile-container
+      h1 Профиль пользователя
+      if username
+        p Добро пожаловать, #{username}!
+        p
+          a(href="/") На главную
+        p
+          a(href="/logout") Выйти
+      else
+        p Вы не вошли!
+        p
+          a(href="/login") Войти
+          p
+  | Выберите тему: 
+  a(href="/set-theme/light") Светлая
+  |  | 
+  a(href="/set-theme/dark") Тёмная
+

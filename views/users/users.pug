@@ -1,0 +1,20 @@
+doctype html
+html(lang="ru")
+  head
+    meta(charset="UTF-8")
+    title Детали пользователя
+    link(rel="stylesheet", href="/styles.css")
+    link(rel="icon", href="/favicon.ico")
+  body(class=theme)
+    .container
+      h1 Детали пользователя
+      .user-details
+        p Имя: #{user.name}
+        p Email: #{user.email}
+
+      p
+        a.back-link(href="/users") Вернуться к списку пользователей
+        |  |  
+        a.back-link(href="/articles") Перейти к списку статей
+p
+          a(href="/") На главную

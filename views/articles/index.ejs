@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Список статей</title>
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="<%= theme %>">
+    <div class="container">
+      <h1>Список статей</h1>
+      <ul class="article-list">
+        <% articles.forEach(article => { %>
+        <li class="article-item">
+          <a href="/articles/<%= article.id %>"><%= article.title %></a>
+        </li>
+        <% }) %>
+      </ul>
+
+      <div class="navigation-links">
+        <a class="back-link" href="/users">← Пользователи</a>
+        <a class="back-link" href="/">→ На главную</a>
+      </div>
+    </div>
+  </body>
+</html>

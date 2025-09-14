@@ -1,0 +1,26 @@
+{
+  "name": "express-template-project",
+  "version": "1.0.0",
+  "description": "## Опис Проєкт демонструє використання двох шаблонізаторів: - PUG для маршрутів `/users` та `/users/:userId` - EJS для маршрутів `/articles` та `/articles/:articleId`",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.2",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.1",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "pug": "^3.0.3",
+    "serve-favicon": "^2.5.1"
+  }
+}

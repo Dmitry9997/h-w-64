@@ -1,0 +1,25 @@
+doctype html
+html
+  head
+    title Регистрация
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    link(rel="stylesheet" href="/styles.css")
+    link(rel="icon" href="/favicon.ico")
+  body(class=theme)
+    .login-wrapper
+      .login-container
+        h1 Регистрация
+        form(method="POST" action="/register")
+          label
+            span Имя
+            input(type="text" name="name" placeholder="Введите имя" required)
+          label
+            span Email
+            input(type="email" name="email" placeholder="Введите email" required)
+          label
+            span Пароль
+            input(type="password" name="password" placeholder="Введите пароль" required)
+          button(type="submit") Зарегистрироваться
+        p
+          a(href="/login") Уже есть аккаунт? Войти

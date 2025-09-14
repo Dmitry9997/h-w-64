@@ -1,0 +1,19 @@
+doctype html
+html(lang="ru")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Список пользователей
+    link(rel="stylesheet", href="/styles.css")
+    link(rel="icon", href="/favicon.ico")
+  body(class=theme)
+    .container
+      h1 Список пользователей
+      ul.user-list
+        each u in users
+          li.user-item
+            a.user-link(href=`/users/${u.id}`) #{u.name} (#{u.email})
+
+      .navigation-links
+        a.back-link(href="/articles") ← К списку статей
+        a.back-link(href="/") → На главную
